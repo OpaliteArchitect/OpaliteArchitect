@@ -5,12 +5,12 @@ Developer specializing in backend systems, CLI utilities, and lightweight web to
 ## Stack
 - **Languages**: C#, TypeScript, Bash, PowerShell
 - **Frameworks**: ASP.NET Core, Avalonia, Astro, Preact
-- **Infrastructure**: Linux, WSL, PostgreSQL
+- **Infrastructure**: Linux, WSL, Docker, PostgreSQL
 
 ---
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,ts,bash,powershell,dotnet,astro,react,linux,cloudflare,postgres,git&perline=6" />
+    <img src="https://skillicons.dev/icons?i=cs,ts,bash,powershell,dotnet,astro,react,linux,cloudflare,postgres,git,docker&perline=6" />
   </a>
 </p>
