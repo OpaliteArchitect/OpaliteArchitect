@@ -1,13 +1,16 @@
-## Hi👋, I'm OpaliteArchitect. 
+# OpaliteArchitect
 
-- I am a **technical operations specialist** and **developer**. Currently learning about DevOps.
-- Powering my workflow with *Zed*, *WSL*, and *Bash/PowerShell scripting*.
-- Feel free to browse [my catalog](https://github.com/OpaliteArchitect?tab=repositories). I hope they're as useful to you as they are to me.
+Developer specializing in backend systems, CLI utilities, and lightweight web tools.
+
+## Stack
+- **Languages**: C#, TypeScript, Bash, PowerShell
+- **Frameworks**: ASP.NET Core, Avalonia, Astro, Preact
+- **Infrastructure**: Linux, WSL, PostgreSQL
 
 ---
 
-<p align="center">
+<p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,astro,react,cs,postgres,sqlite,ubuntu,linux,windows,powershell,bash,git&perline=8" />
+    <img src="https://skillicons.dev/icons?i=cs,ts,bash,powershell,dotnet,astro,react,linux,cloudflare,postgres,git&perline=6" />
   </a>
 </p>
