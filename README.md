@@ -1,6 +1,6 @@
 # OpaliteArchitect
 
-Developer specializing in backend systems, CLI utilities, and lightweight web tools.
+Computer Science student from the Philippines specializing for .NET and React roles.
 
 ## Stack
 - **Languages**: C#, TypeScript, Bash, PowerShell
