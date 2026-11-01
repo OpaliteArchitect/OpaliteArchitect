@@ -1,16 +1,24 @@
 # OpaliteArchitect
 
-Computer Science student from the Philippines specializing for .NET and React roles.
+Computer Science student from the Philippines specializing in full-stack .NET and React development.
 
-## Stack
-- **Languages**: C#, TypeScript, Bash, PowerShell
-- **Frameworks**: ASP.NET Core, Avalonia, Astro, Preact
-- **Infrastructure**: Linux, WSL, Docker, PostgreSQL
+I'm a big fan of CLI-first workflows and using AI while being accountable for everything.
 
 ---
 
-<p align="left">
+### Languages
+- **C#** | **JavaScript/TypeScript** | **SQL (T-SQL)**
+
+### Frameworks & Libraries
+- **ASP.NET Core** | **React** | **Vite** | **Tailwind CSS** | **Avalonia** | **Astro**
+
+### Tools & Environment
+- **Linux** | **WSL** | **Zed** | **Git** | **Cloudflare**
+
+---
+
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,ts,bash,powershell,dotnet,astro,react,linux,cloudflare,postgres,git,docker&perline=6" />
+    <img src="https://skillicons.dev/icons?i=cs,ts,dotnet,react,astro,tailwind,vite,linux,git,cloudflare&perline=5" />
   </a>
 </p>
